@@ -1,0 +1,62 @@
+/* Body */
+body {
+    padding-top: 90px; 
+}
+body {
+    background-color: #f8f4ef;
+    color: #3a1f04;
+    font-family: "Segoe UI", sans-serif;
+    margin-top: 70px;
+}
+
+/* Navbar */
+.navbar {
+    background-color: #7b1113;
+    border-radius: 12px;
+    padding: 0.5rem 1rem;
+}
+
+.navbar .navbar-brand {
+    color: #fff !important;
+    font-weight: bold;
+}
+
+.navbar .nav-link {
+    color: #fff !important;
+    margin-left: 1rem;
+}
+
+.navbar .nav-link:hover {
+    color: #f8d7da !important;
+}
+
+/* Main container */
+.main-container {
+    background-color: #fff8f3;
+    padding: 40px;
+    border-radius: 20px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+/* Headings */
+h1, h3 {
+    color: #7b1113;
+}
+
+/* Buttons */
+button {
+    background-color: #7b1113;
+    color: white;
+    border: none;
+    border-radius: 8px;
+}
+
+button:hover {
+    background-color: #a0131a;
+}
+
+/* Cards (for GWA & Clubs) */
+.card {
+    border-radius: 18px;
+    background-color: #ffffff;
+}
